@@ -1,0 +1,18 @@
+{
+  "name": "my-git",
+  "version": "1.0.0",
+  "description": "An in-memory Git simulator built in pure JavaScript that implements a Directed Acyclic Graph (DAG) to handle commits, branching, 3-way merging, and rebasing.",
+  "main": "Git.js",
+  "scripts": {
+    "test": "node Git.test.js"
+  },
+  "keywords": [
+    "git",
+    "simulator",
+    "dag",
+    "version-control",
+    "javascript"
+  ],
+  "author": "",
+  "license": "ISC"
+}
